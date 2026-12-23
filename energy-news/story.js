@@ -1,7 +1,7 @@
 // Interactive charts for energy-news/index.html. Data: data/figs.json (built by export_website_data.py).
 (function () {
-  var NAVY = '#0c2340', GOLD = '#ae9142', RED = '#c0392b', BLUE = '#2a6fb0', ORANGE = '#e08a1e', GREY = '#7d8793';
-  var FONT = { family: '"Source Sans 3", Arial, sans-serif', size: 14, color: '#1f2933' };
+  var NAVY = '#0c2340', TEAL = '#0f766e', RED = '#c0392b', BLUE = '#2a6fb0', ORANGE = '#e08a1e', GREY = '#7d8793';
+  var FONT = { family: '"IBM Plex Sans", Arial, sans-serif', size: 13, color: '#1f2933' };
   var CFG = { displayModeBar: false, responsive: true };
   var F;
 
@@ -68,7 +68,7 @@
       tr.push({ x: x, y: f(M.nonpersistent), type: 'scatter', mode: 'lines', name: 'Non-persistent', line: { color: BLUE, width: 1.5 }, hovertemplate: '%{y:.2f}' });
     } else {
       tr.push({ x: x, y: f(M.signal), type: 'scatter', mode: 'lines', name: 'All coverage', line: { color: '#c3c8cf', width: 1.2 }, hovertemplate: '%{y:.2f}' });
-      tr.push({ x: x, y: f(M.topics[sigTopic]), type: 'scatter', mode: 'lines', name: F.topics[sigTopic], line: { color: GOLD, width: 1.8 }, hovertemplate: '%{y:.2f}' });
+      tr.push({ x: x, y: f(M.topics[sigTopic]), type: 'scatter', mode: 'lines', name: F.topics[sigTopic], line: { color: TEAL, width: 1.8 }, hovertemplate: '%{y:.2f}' });
     }
     var shapes = [], ann = [], wide = document.getElementById('chSignal').clientWidth > 600, main = tr[0].y;
     if (sigView === 'agg') {
